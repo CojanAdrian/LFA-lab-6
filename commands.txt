@@ -1,0 +1,1 @@
+& C:\Users\drnco\AppData\Local\Microsoft\WindowsApps\python3.11.exe -m tinyflow.main examples\sample.tf --tokens --ast --run

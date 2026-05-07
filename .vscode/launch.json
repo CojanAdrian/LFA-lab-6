@@ -1,0 +1,32 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "TinyFlow: Run Sample",
+            "type": "python",
+            "request": "launch",
+            "module": "tinyflow.main",
+            "args": [
+                "examples/sample.tf",
+                "--tokens",
+                "--ast",
+                "--run"
+            ],
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "TinyFlow: Tests",
+            "type": "python",
+            "request": "launch",
+            "module": "unittest",
+            "args": [
+                "discover",
+                "-s",
+                "tests"
+            ],
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal"
+        }
+    ]
+}
